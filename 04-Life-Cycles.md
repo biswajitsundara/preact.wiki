@@ -1,6 +1,15 @@
 Each component in Preact has a lifecycle that we can monitor and manipulate during its three main phases. 
 * The three phases are: `Mounting`, `Updating`, and `Unmounting`.
 
+## Mounting Life Cycles
+* When an instance of component is being created and inserted into the DOM.
+* `constructor(props)` is a special function that will be called when a new component is created.
+* Constructor is used to `initialize state` and `binding event handlers`
+* We can't do side effects in constructor like HTTP requests. 
+* We need to use `super(props)` so this will call the base class constructor
+* This is the place where we can directly overwrite the state using `this.state`
+
+
 ## 1. ComponentWillMount
 * This method is called before the component is mounted. (in the DOM)
 * It is only called once during the lifetime of the component. (before the render method is called)
