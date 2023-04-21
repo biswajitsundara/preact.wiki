@@ -14,4 +14,18 @@ Each component in Preact has a lifecycle that we can monitor and manipulate duri
 * It takes two parameters: props and state
 * It should return an object that represents the updated state, or null if no state update is necessary.
 * Since it's a static method, it doesn't have access to `this` keyword.
+* Do not cause side effects like HTTP requests. 
+* This is optional and rarely used.
+
+
+## Render
+* The only required method in class component
+* Read props and state and returns JSX
+* Do not change state or interact with DOM or make AJAX call.
+* After render method children component's life cycle methods are also executed.
+
+* After render method children component's life cycle methods are also executed.
+
+
+
 
