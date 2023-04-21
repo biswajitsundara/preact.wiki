@@ -24,7 +24,40 @@ Each component in Preact has a lifecycle that we can monitor and manipulate duri
 * Do not change state or interact with DOM or make AJAX call.
 * After render method children component's life cycle methods are also executed.
 
-* After render method children component's life cycle methods are also executed.
+```js
+//MyComponent.js
+import { h, Component } from "preact";
+
+class MyComponent extends Component {
+  render() {
+    return (
+      <div>
+        <h1>Hello, {this.props.name}!</h1>
+        <p>{this.props.description}</p>
+      </div>
+    );
+  }
+}
+
+export default MyComponent;
+```
+
+```js
+//Parent.js
+import { h, Component } from "preact";
+import MyComponent from "./MyComponent";
+
+class Parent extends Component {
+  name = "Alice";
+  description = "This is a Preact component example.";
+
+  render() {
+    return <MyComponent name={this.name} description={this.description} />;
+  }
+}
+
+export default Parent;
+```
 
 
 
