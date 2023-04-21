@@ -10,3 +10,8 @@ Each component in Preact has a lifecycle that we can monitor and manipulate duri
 
 
 ## getDerivedStateFromProps()
+* The purpose of getDerivedStateFromProps() is to update the component's state based on changes in its props. 
+* It takes two parameters: props and state
+* It should return an object that represents the updated state, or null if no state update is necessary.
+* Since it's a static method, it doesn't have access to `this` keyword.
+
